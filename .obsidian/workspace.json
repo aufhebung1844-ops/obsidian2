@@ -207,14 +207,12 @@
             "id": "03d02cd42df01c1b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "the digital activism gap 55.md",
-                "mode": "source",
-                "source": false
+                "file": "Evernote/barry/_resources/PoS_241-242.resources/unknown_filename.png"
               },
-              "icon": "lucide-file",
-              "title": "the digital activism gap 55"
+              "icon": "lucide-image",
+              "title": "unknown_filename"
             }
           }
         ],
@@ -378,10 +376,10 @@
   },
   "active": "03d02cd42df01c1b",
   "lastOpenFiles": [
+    "the digital activism gap 55.md",
     "obsidian2/синхронизация.md",
     "синхронизация.md",
     "README.md",
-    "the digital activism gap 55.md",
     "Без названия 1",
     "scharff2023 153-154.md",
     "Без названия.md",
