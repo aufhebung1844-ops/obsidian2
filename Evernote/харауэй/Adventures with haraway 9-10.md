@@ -1,0 +1,3 @@
+---
+---
+She is  “one of  the premier feminist science theorists of  our generation” (Lederman 2002:164);  a  “path-breaking feminist philosopher of  science” (Peterson 2008:609);  and “one of  the rare feminist writers to be accorded the status of  author, quoted and named by both feminist and non-feminist writers”  (Sofoulis 2003:63).  The Cyborg Manifesto is considered by some “the central theoretical statement”  of  the field called cultural studies of science (Wolfe 2003:2).  When giving the 2002 Rothschild Lecture in the History of  Science at Harvard,  she was introduced as being  “just about as famous as it is possible to be within the academy”  (cited in Schneider 2005:22–23).

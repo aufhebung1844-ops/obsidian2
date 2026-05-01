@@ -1,0 +1,12 @@
+---
+tags:
+  - феминистская-эстетика
+  - инстаграм-эстетика
+  - инстаграм-феминизм
+  - пастель
+  - глиттер
+  - мэйкап
+---
+A first, and immediately noticeable, characteristic of Instagram feminism is the prevalence of a ‘girly’ aesthetic. Rather than disassociating from forms of aesthetics that can be described as stereotypically feminine, new digital feminisms appear to openly embrace them. Rhinestones, glitter, sequins, lace, soft lighting, candy and pastel colours, pretty flowers, princess crowns, dreamy atmospheres and every shade of pink are all common elements which frequently fill the Instagram archives of those who advocate for feminism on the platform. Menstrual blood becomes red glitter and feminist quotes can be found as hot pink neon signs or on rose-tinted backgrounds adorned with sparkling stickers. Following the same pattern, the embodiment of such aesthetic is usually found in doe-eyed teen girls with flowing hair, wearing minimal (or, sometimes, artfully excessive) makeup. Already at a purely visual stage, this eye-catching and candy-coloured aesthetic carries a series of contradictions which present potentially
+problematic implications...
+Nevertheless, we cannot fail to note that **the identification of femininity with youthful girliness which emerges from many of the pictures of digital feminist artists also holds problematic connotations.** First, it can be argued that i**t excludes older, or even simply fully-adult women**, **often concentrating on teenage problems of body image linked to self-confidence**, while failing to address other crucial issues faced by women more largely. Secondly, as a consequence, it also implicitly reproduces the dangerous identification of desirable femininity with youthfulness. In several cases, this relationship is made even more problematic when the embodiment of this aesthetic appears to be a ‘woman-child’ Lolita. Pictures of rosy-cheeked teenage, or teenage-looking, girls in suggestive poses wearing white frilly underwear and ankle socks, sometimes juxtaposed with pastel pink bondage harnesses or pole-dancing shoes (e.g. on Bystrom’s Instagram page) are a very common example of self-authored Instagram imagery. In this sense, such aesthetics seem to betray an often ambiguous tension between the oppositional reclaiming of young feminine sexuality and the reproduction of what Morna Laing identifies as consumer society’s and the fashion industry’s fixation with the infantilisation of women.

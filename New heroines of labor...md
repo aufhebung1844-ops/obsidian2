@@ -1,0 +1,9 @@
+---
+tags:
+  - постсовок
+  - гендер-в-россии
+  - 90е
+---
+The demise of the Soviet Union prompted a profound rethinking of gender identities and a re-evaluation of Soviet gender politics, with contradictory effects. On the one hand, feminism resurfaced as a critical discourse and as a form of collective action, developing in close collaboration with transnational activist networks and foreign donor agencies ([Hemment, 2008](https://journals.sagepub.com/doi/10.1177/0038038513516830#bibr21-0038038513516830); [Sperling, 1999](https://journals.sagepub.com/doi/10.1177/0038038513516830#bibr45-0038038513516830)). Feminist discourse also began to circulate in the mass media and in the academic community ([Tartakovskaya, 2010](https://journals.sagepub.com/doi/10.1177/0038038513516830#bibr46-0038038513516830)) and was symbolically aligned with the democratisation process and the liberal discourse of equal rights and opportunities. On the other hand, the socialist model of emancipation was heavily criticised, as elsewhere in the post-socialist region ([Funk, 2007](https://journals.sagepub.com/doi/10.1177/0038038513516830#bibr10-0038038513516830); [Ghodsee, 2004](https://journals.sagepub.com/doi/10.1177/0038038513516830#bibr11-0038038513516830)), resulting in a certain ‘re-traditionalisation’; that is, an upsurge of traditional notions of gender as a way of dealing with the allegedly ‘distorted’ Soviet past ([Ashwin, 2000](https://journals.sagepub.com/doi/10.1177/0038038513516830#bibr2-0038038513516830)).
+
+Feminism in post-Soviet Russia developed thanks to considerable western funding, and when this funding gradually dried up in the mid 2000s, feminist organisations largely disintegrated ([Tartakovskaya, 2010](https://journals.sagepub.com/doi/10.1177/0038038513516830#bibr46-0038038513516830)).

@@ -1,0 +1,9 @@
+---
+tags:
+  - лайфстайл
+  - лайфстайл-феминизм
+  - мобилизация
+  - коллективная-идентичность
+  - индивидуализация-феминизма
+---
+ **[Haenfler et al. (2012](https://journals.sagepub.com/doi/full/10.1177/0731121418757505?journalCode=spxb&casa_token=yr_1EAJaRwkAAAAA%3Af1A6zAyYNfOClcbkcWSWazSo-wcRo53onJP7tCJ39hB8GwAh_V0Sh41OUkOIcC9ClSgR0XaUgwT9sg#bibr21-0731121418757505):6) usefully suggested the concept of “lifestyle movements” as a framework for understanding more submerged and individualistic movement activity. They identified several key ways that lifestyle movements differ from more stereotypical social movements, saying participation in lifestyle movements is “1) relatively individualized and private, 2) ongoing rather than episodic, and 3) aimed at changing cultural and economic practices rather than targeting the state” ([Haenfler et al. 2012](https://journals.sagepub.com/doi/full/10.1177/0731121418757505?journalCode=spxb&casa_token=yr_1EAJaRwkAAAAA%3Af1A6zAyYNfOClcbkcWSWazSo-wcRo53onJP7tCJ39hB8GwAh_V0Sh41OUkOIcC9ClSgR0XaUgwT9sg#bibr21-0731121418757505):6). In addition, they argue that lifestyle movements tend to focus on identity and organize in a structurally diffuse manner. Despite the individual-level focus of lifestyle movements, [Haenfler et al. (2012](https://journals.sagepub.com/doi/full/10.1177/0731121418757505?journalCode=spxb&casa_token=yr_1EAJaRwkAAAAA%3Af1A6zAyYNfOClcbkcWSWazSo-wcRo53onJP7tCJ39hB8GwAh_V0Sh41OUkOIcC9ClSgR0XaUgwT9sg#bibr21-0731121418757505):14) admitted that lifestyle movements could “serve as a bridge to direct involvement in more conventional politics.” [(Fuist et al., 2018)](https://www.zotero.org/google-docs/?HLhjTt)**

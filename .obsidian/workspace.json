@@ -1,0 +1,429 @@
+{
+  "main": {
+    "id": "404ebe396f00523b",
+    "type": "split",
+    "children": [
+      {
+        "id": "7197a51ecb4771c4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dc45f41e39a9fb9c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "repo2020 218..md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "repo2020 218."
+            }
+          },
+          {
+            "id": "649756341f695e7a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "repo2020 219.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "repo2020 219"
+            }
+          },
+          {
+            "id": "48d30603aadd96f0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "repo2020 220.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "repo2020 220"
+            }
+          },
+          {
+            "id": "1343b07d318f2105",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "repo2020 221.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "repo2020 221"
+            }
+          },
+          {
+            "id": "0bb9ce39c73ce42b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "networked_the_new_social.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "networked_the_new_social"
+            }
+          },
+          {
+            "id": "c224c40b58fb8563",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "sperling 1999 46.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "sperling 1999 46"
+            }
+          },
+          {
+            "id": "63a60f092277d9be",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Evernote/методология/gapova2014 13-14.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "gapova2014 13-14"
+            }
+          },
+          {
+            "id": "93c829f3be64b35e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "gataulina2025 10-11.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "gataulina2025 10-11"
+            }
+          },
+          {
+            "id": "d6a1a51adecdee73",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "savolainen et al 2023-1332.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "savolainen et al 2023-1332"
+            }
+          },
+          {
+            "id": "44799661866fb5a4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "chuikina2026 5.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "chuikina2026 5"
+            }
+          },
+          {
+            "id": "07c4795209d92c4c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ontopower vii-viii.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ontopower vii-viii"
+            }
+          },
+          {
+            "id": "d484a9088768f523",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "srtukov Digital Journalism 155.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "srtukov Digital Journalism 155"
+            }
+          },
+          {
+            "id": "2695030cedb61859",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "srtukov Digital Journalism 158.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "srtukov Digital Journalism 158"
+            }
+          },
+          {
+            "id": "a05d451e7446be38",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "srtukov Digital Journalism 161.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "srtukov Digital Journalism 161"
+            }
+          },
+          {
+            "id": "03d02cd42df01c1b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "the digital activism gap 55.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "the digital activism gap 55"
+            }
+          }
+        ],
+        "currentTab": 14
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5220e8cb58370bae",
+    "type": "split",
+    "children": [
+      {
+        "id": "7dfe8410eff79a1c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b814552ea6c216e6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "b01363666cc9dea5",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "path:obsidian2",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "0835b718c0052be7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "56b5055bd15e10cd",
+    "type": "split",
+    "children": [
+      {
+        "id": "7429b63986d1afd9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1c60418593e4758e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "gataulina2025 10-11.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для gataulina2025 10-11"
+            }
+          },
+          {
+            "id": "0a76270bc48adda3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Evernote/колониализм/dissertation_solovey 202.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из dissertation_solovey 202"
+            }
+          },
+          {
+            "id": "3d60f4a4d00e1441",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "6d9c5ef6033afa19",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "token.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура token"
+            }
+          },
+          {
+            "id": "5f2853607c06f756",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Создать новую базу": false,
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "obsidian-importer:Open Importer": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "03d02cd42df01c1b",
+  "lastOpenFiles": [
+    "obsidian2/синхронизация.md",
+    "синхронизация.md",
+    "README.md",
+    "the digital activism gap 55.md",
+    "Без названия 1",
+    "scharff2023 153-154.md",
+    "Без названия.md",
+    "obsidian2/README.md",
+    "token.md",
+    "Без названия",
+    "obsidian2",
+    "srtukov Digital Journalism 161.md",
+    "srtukov Digital Journalism 158.md",
+    "srtukov Digital Journalism 155.md",
+    "ontopower vii-viii.md",
+    "chuikina2026 5.md",
+    "savolainen et al 2023-1332.md",
+    "rosemary clark-parsons 25.md",
+    "rosemary clark-parsons 23-24.md",
+    "savolainen et al 2023 1332.md",
+    "Evernote/internet/plantin-et-al 2016 297.md",
+    "Evernote/internet/lewis-christin-2022 1648.md",
+    "Evernote/теория феминизм/woke affect, neoliberalism.md",
+    "Evernote/аффект/pain generation, Saraswati 2021 67.md",
+    "Kylie Jarrett 2008..md",
+    "Kylie Jarrett 2008,.md",
+    "Kylie Jarrett 2008.md",
+    "Evernote/internet/Faucher 2018 114.md",
+    "gataulina2025 23.md",
+    "Untitled.canvas",
+    "Pasted image 20240721170742.png",
+    "Pasted image 20240721164711.png",
+    "Pasted image 20240721164403.png",
+    "Pasted image 20240721134115.png",
+    "Pasted image 20240717215233.png",
+    "Pasted image 20240716212117.png",
+    "Pasted image 20240716212107.png",
+    "Pasted image 20240716211825.png",
+    "Pasted image 20240716204701.png",
+    "Pasted image 20240716105702.png",
+    "obsidian old",
+    "Evernote/харауэй/_resources",
+    "Evernote/харауэй",
+    "Evernote/феминизм история/_resources",
+    "Evernote/феминизм история",
+    "Evernote/трафик/_resources",
+    "Evernote/трафик"
+  ]
+}

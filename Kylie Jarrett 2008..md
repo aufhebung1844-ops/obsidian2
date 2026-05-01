@@ -1,0 +1,11 @@
+---
+tags:
+  - неолиберальный-субъект
+  - неолиберализм-онлайн
+  - веб20
+  - власть-пользователей
+  - интерактивность
+---
+Essentially, neoliberal philosophy is grounded in an underlying belief in “…the self–activating capacities of free human beings, citizens, subjects” [[9](https://firstmonday.org/ojs/index.php/fm/article/download/2140/1947?inline=1#9)]. The two mutually informing components of liberal governance are the reduction of direct and overt government intervention and an insistence on the autonomy and choice of the individual (Wright, 2003). The ideal neoliberal subject is thus one who is conceived as being free, both in the sense of having the capacity to choose and in the sense of being without external controlling forces. Within this framework, the ethic of liberal or neoliberal governmentality is that individuals be allowed to govern themselves. In Rose’s estimation the governable neoliberal subject is one who is a ‘self–steering Self’, obliged by the form of neoliberal governance to freely choose their life trajectory and to assume responsibility for that path. This couples with the state’s withdrawal from service provision and the installation of a variety of competitive, private or quasi–public organisations as locations for social agency and citizenship. This nexus, Rose argues, reconceptualises the citizen as an ‘active agent’ choosing between consumer options, creating an imperative of activity as opposed to dependence and passivity.
+
+This description of the neoliberal subject aligns very clearly with the subject being addressed within interactive media. By not rigidly defining the relationship of the user to the technology and by allowing the ‘play’ of creativity, interactivity refers to an already agential subject: a subject with the _a priori_ power to act. This subject is also freed from a rigid relationship with the dictates of the technology, licensed by the ‘you may’ exhortation to effect at least the illusion of autonomous agency, making generative choices which steer engagement with the site. The Web 2.0 user thus is represented as both agential and endowed with freedom from externally derived controls. It would seem that the user being addressed in this interactive and participatory media is the ideal, active neoliberal citizen.

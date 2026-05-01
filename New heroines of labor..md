@@ -1,0 +1,6 @@
+---
+tags:
+  - советский-гендер
+  - гендер-ссср
+---
+The Soviet Union was characterised by the political project of ‘emancipation from above’, the absence of an autonomous women’s movement and the discrediting of feminism as a bourgeois idea. The Soviet gender order rested on a simultaneous emphasis on equality and difference: gender equality was officially proclaimed, yet at the same time gender relations were apprehended in essentialist terms and male dominance in the public sphere was largely unquestioned. In its attempt to transform gender relations, Soviet modernity shared certain features with late-modern gender arrangements, such as equality as a policy goal, the expansion of women’s education and the increasing inclusion of women in politics and labour markets. Driven largely by economic, (bio)political and military concerns, the Soviet state implemented a number of policies which in the West were pursued by women’s movements, such as the legalisation of abortion (although banned between 1936 and 1955), a quota for women in parliament and paid maternity leave ([Buckley, 1989](https://journals.sagepub.com/doi/10.1177/0038038513516830#bibr5-0038038513516830)).

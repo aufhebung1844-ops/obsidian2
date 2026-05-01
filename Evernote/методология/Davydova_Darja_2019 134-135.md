@@ -1,0 +1,14 @@
+---
+
+tags: 
+  - этнография
+  - дискурс-анализ
+  - дискурсивная-технология
+  - риторика
+  - социология-знания
+  - критический-дискурс-анализ
+
+---
+My methodology combines two approaches: the Sociology of Knowledge Approach to Discourse (SKAD) and Critical Discourse Analysis (CDA). SKAD, as proposed by sociologist Reiner Keller (2011), is a sequential analysis of data, which includes step-by-step coding and mapping in order to identify interpretative schemes, classification categories, phenomenal structures, and narratives that organize meaning-making and legitimations for action in relation to a particular phenomenon or social problem. I code and analyze causal relationships, classifications, concepts, signs, symbols, images, and the writing style that is used to name and describe gendered, sexualized, and racialized groups of people. I examine the use of narrative structures, appeals to emotions, rhetorical devices (such as sarcasm, irony, sensationalization, hyperbole, metaphor, and comparison), visual elements (such as illustrations, photographs, and videos), and elements of evidence (such as photo-evidence and testimonies). I also pay close attention to how events are described and named, and what is implied in those descriptions. I find such a step-by-step approach to data analysis particularly useful, because it allows for an empirically 135
+grounded and systematic way to identify how facts and claims are used and organized and how actions are legitimized. At the same time, SKAD is interested in revealing the power-effects of discourse––the way in which discourse is a part of the social infrastructure that works to solve a social problem––and thus it is also, in a sense, a case study, an observation, and even an ethnographic description (Keller, 2011). In my analysis, a combination of this systematic and multi-method approach helps me examine the spectrum of meanings and connections between claims about race/ethnicity, sexuality, gender, and political regimes.
+However, since I seek to analyze processes of sexualization and racial/ethnic othering within discourse, my goal is not merely to identify the spectrum of claims proposed by oppositional media, but rather to analyze the role of discourse in the (re)production of and challenge to dominance (van Dijk, 1993). Therefore, in accordance with the methodology of Critical Discourse Analysis, I take a critical stance and seek to identify and examine hegemonic discourses and look for sites of resistance. I analyze the ways in which groups are named and described, whose agency is encoded in narratives, and whose voices are expressed. This plane of analysis is more interpretative rather than being an impartial analysis of grammar and semantics and is heavily influenced by my own political commitments to feminist and anti-racist social justice.

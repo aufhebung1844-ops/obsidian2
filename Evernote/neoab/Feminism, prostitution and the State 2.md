@@ -1,0 +1,14 @@
+---
+
+tags: 
+  - государство
+  - миграция
+  - швед
+  - феминизм
+  - аболиционизм
+  - глобальное
+  - неоаб
+
+---
+Neo-abolitionism can be conceived as a new versionof an established approach to prostitution, abolitionism, that seeks to shutdown the spaces and places wherein commercial se x is transacted. This w orks bycriminalising activities attendant to sex work such as pimping, proﬁteering,living oﬀ the earnings of prostitution, organising and so on. We can think aboutthis as a regime that a ttempts to squeeze ‘suppl y’ by criminalising its technologies,human or otherwise, b ut on pa per a t least, does not punish the seller.Neo-abolitionism continues to argue that states ought to attempt to abolishprostitution but shifts attention towards demand as the pivot to this end goal.If demand for commer cial sex is made a c rime, then s uppl y will wither on the vine.This shift was ﬁrst adop ted in the Western world in Sweden as part of itsradical feminist statecraft agenda and posited commercial sex, in which womenwere sellers and men buyers, as an unacceptable and violent expression ofpatriarchy, requiring ameliorative state intervention. It was thus conceived as apolicy designed to abolish prostitution per se. Through a process describedelsewhere (see Swanström in this volume) it swiftly became reworked again toaddress traﬃcking in women for the purposes of sexual exploitation, inresponse to the presence of migrant women in the Swedish sex trade, andshadowing international anti-traﬃ cking frameworks then emerging in theUN, the EU and elsewhere.
+This brief social history of the idea isolates the two deﬁning themes of neo-abolitionism. Firstly that it understands prostitution per se as a form of vio-lence against women, in keeping with radical feminist accounts of genderrelation s and gendered power. Secondly, that it conceives prostitution and sex-traﬃcking as inseparable both conceptually (how we think about them) and interms of policy ﬁelds (how states respond to them). Hence neo-abolitionismdisaggregates ‘sex traﬃcking’ from other forms of traﬃcking (such as labouror organ traﬃcking) and, in policy terms, delinks prostituti on from socialpolicy frameworks such as harm reduction and anti-poverty measures andfocuses instead on criminal justice and law enforcement responses.Since Sweden’s Act came into eﬀect in 1999, Finland, Norway, Northern Ire-land, France and the Republic of Ireland have all adopted, or are on verge ofadopting, neo-aboliti onism, though not always faithfully. In Northern Irelandf or instance, those selling se x in groups of more than one person can be pr osecutedfor brothel keeping thus producing a strange variant of neo-abolitionism thatconceives of the person selling sex as simultaneously a victim and a perpetrator of a crime, a profound contradiction surely.

@@ -1,0 +1,13 @@
+---
+
+tags: 
+  - знание
+  - рашка
+  - феминизм
+  - нко
+  - активизм
+  - академия
+  - перестройка
+
+---
+an  in dependent  discourse on    women’s issues arose in the perestroika period. The intellectual collective “Lotus” (League for Emancipation from Sexual Ste reo types) was formed in 1988 with Olga Voronina, Valentina Konstantinova, Natasha Zakharova, and Anastasia Posadskaya (Posadskaya 1994, 2). This core group would    later be the  nucleus of the Center for Gender Studies in Moscow. The group focused on  women’s status in the USSR and a commitment to in de pen dent research on women— something almost entirely absent in the Soviet Union. The Center was established prior to the collapse of the USSR. In that same time period, in Leningrad (St.  Petersburg) Olga Lipovskaya initiated the    Free Association of Feminist Organizations, in  collaboration with  Natalia Filippova in  Moscow, in order to develop “ women’s, gender and feminist studies as part of Soviet scholarship” (Voronina 1994, 51). These developments in the perestroika period    were central to the rise of “academic feminism” in Rus sia (Zdravomyslova and Temkina 2002). In  addition  to  these  intellectual  activities,    women  or ga nized  all  kinds  of  associations. In fact, in the early 1990s there    were estimates that more than fifty thousand  nonprofit  organizations  had emerged  in Rus sia  (Ruffin,  McCarter, and Upjohn 1996, 4). Many of those organizations    were run by    women and/or focused on    women’s  issues. The activities  of these organizations  ranged  widely in terms of their focus as well as in their feminist orientation. With few exceptions, Rus sian    women and their organizations eschewed the language of feminism  to  describe  their  work  (Holmgren  1995;  Sperling  1999).  There    were and continue to be reservations about the term “feminism.” Often erroneously associated with foreign influences, feminists garner negative ste reo types.22 But  feminism  is  also  associated  with an approach  to  equality  that  was  delegitimized by the failure of state socialism to carry it out. As I described earlier, the language of equality and emancipation— key state socialist sex equality items— are deeply fraught in the post- Soviet context. Thus, it is im por tant to see the par tic u lar discursive challenges, in addition to the formidable institutional challenges, that    women’s or ga niz ing faced in the late perestroika and post- Soviet periods, particularly as we look at the entrance of many of these organizations and    women into the global women’s rights machinery
