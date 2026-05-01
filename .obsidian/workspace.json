@@ -207,12 +207,14 @@
             "id": "03d02cd42df01c1b",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Evernote/barry/_resources/PoS_241-242.resources/unknown_filename.png"
+                "file": "0_None_of_this 2019 Alice Marwick 2.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "unknown_filename"
+              "icon": "lucide-file",
+              "title": "0_None_of_this 2019 Alice Marwick 2"
             }
           }
         ],
@@ -377,6 +379,7 @@
   "active": "03d02cd42df01c1b",
   "lastOpenFiles": [
     "the digital activism gap 55.md",
+    "Evernote/barry/_resources/PoS_241-242.resources/unknown_filename.png",
     "obsidian2/синхронизация.md",
     "синхронизация.md",
     "README.md",
@@ -404,7 +407,6 @@
     "Kylie Jarrett 2008,.md",
     "Kylie Jarrett 2008.md",
     "Evernote/internet/Faucher 2018 114.md",
-    "gataulina2025 23.md",
     "Untitled.canvas",
     "Pasted image 20240721170742.png",
     "Pasted image 20240721164711.png",
@@ -415,7 +417,6 @@
     "Pasted image 20240716212107.png",
     "Pasted image 20240716211825.png",
     "Pasted image 20240716204701.png",
-    "Pasted image 20240716105702.png",
     "obsidian old",
     "Evernote/харауэй/_resources",
     "Evernote/харауэй",
